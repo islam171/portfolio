@@ -1,0 +1,16 @@
+.skills{background:var(--surface);border-block:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.sub{font-size:1.05rem;margin-bottom:16px}
+.list{list-style:none}
+.row{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:10px;padding:10px 0;font-weight:600;b{color:var(--accent);font-variant-numeric:tabular-nums;min-width:3.2ch;text-align:right}}
+.dots{border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.track{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.fill{height:100%;background:var(--accent);border-radius:3px;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+@media (max-width:860px){.cols{grid-template-columns:1fr;gap:36px}}
+.fill{position:relative}
+.fill::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,#fff7,transparent);transform:translateX(-100%);animation:shine 2.4s ease-in-out infinite}
+@keyframes shine{to{transform:translateX(100%)}}
+.name{display:inline-flex;align-items:center;gap:10px}
+.icon{width:1.4em;height:1.4em;transform:scale(0) rotate(-120deg);transition:transform .7s cubic-bezier(.3,1.7,.5,1) .15s}
+.seen .icon{transform:none}
+.row:hover .icon{transform:scale(1.3) rotate(10deg)}

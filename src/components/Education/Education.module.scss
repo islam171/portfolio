@@ -1,0 +1,4 @@
+.edu{background:var(--surface);border-block:1px solid var(--line)}
+.line{list-style:none;border-left:2px solid var(--line);margin-left:6px}
+.item{position:relative;padding:0 0 36px 28px;&::before{content:'';position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--accent)}
+  time{color:var(--accent);font-weight:700;font-size:.9rem}h3{font-size:1.4rem}p{color:var(--muted)}}

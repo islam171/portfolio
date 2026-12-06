@@ -1,0 +1,12 @@
+.credo{position:relative;overflow:hidden;background:var(--surface);border-top:1px solid var(--line);padding:20px 0}
+.fig{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 14px;text-align:center;opacity:0;transform:translateY(10px);transition:opacity .9s ease,transform .9s ease;
+  blockquote{font-size:.95rem;font-weight:600}
+  figcaption{font-size:.8rem;color:var(--muted)}}
+.on .fig{opacity:1;transform:none}
+.label{font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.star{width:11px;height:11px;background:var(--accent);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{transform:scale(.5) rotate(0);opacity:.5}50%{transform:scale(1.2) rotate(45deg);opacity:1}}
+.petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;
+  i{position:absolute;top:-12px;background:linear-gradient(135deg,#ffc2d1,#ff8fab);border-radius:150% 0 150% 0;opacity:.75;animation:fall linear infinite}}
+@keyframes fall{0%{transform:translate3d(0,-12px,0) rotate(0)}100%{transform:translate3d(-30px,90px,0) rotate(300deg)}}
+@media (prefers-reduced-motion:reduce){.petals{display:none}}

@@ -1,0 +1,6 @@
+.loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-content:center;justify-items:center;gap:18px;animation:lift .9s cubic-bezier(.76,0,.24,1) 1.5s forwards}
+.word{font-size:clamp(1.8rem,6vw,3.4rem);font-weight:800;opacity:0;animation:track 1.4s ease forwards}
+.bar{display:block;height:3px;width:0;background:var(--accent);animation:grow 1.3s ease .2s forwards}
+@keyframes track{from{opacity:0;letter-spacing:.5em}to{opacity:1;letter-spacing:-.02em}}
+@keyframes grow{to{width:min(220px,50vw)}}
+@keyframes lift{to{transform:translateY(-100%);visibility:hidden}}
